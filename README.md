@@ -1,4 +1,3 @@
-/*# determining-the-type-of-Integer-*/
 #include <stdio.h>
 int main() {
     int p;
